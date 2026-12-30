@@ -1,0 +1,1 @@
+body:has(.d-moved){background:var(--cream)}.d-moved h1{font-size:var(--h2);line-height:.95}.d-moved p{margin-top:1rem}@view-transition{navigation:none}
